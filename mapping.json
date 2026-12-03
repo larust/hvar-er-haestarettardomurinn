@@ -6193,6 +6193,14 @@
     "verdict_date": "10. september 2026",
     "decision_status": "Hafnað"
   },
+  "423/2025": {
+    "supreme_case_number": "2026-139",
+    "supreme_case_link": "https://island.is/s/haestirettur/akvardanir/A6921DA6-57E1-4860-AB5C-377809CB72BA",
+    "appeals_case_link": "https://island.is/domar/g-187c2bad-e3d1-4d72-b8f2-fa12a2cc243a",
+    "source_type": "ákvörðun",
+    "verdict_date": "24. nóvember 2026",
+    "decision_status": "Hafnað"
+  },
   "424/2018": [
     {
       "supreme_case_number": "2018-150",
@@ -6666,6 +6674,14 @@
     "source_type": "dóm",
     "verdict_date": "26. mars 2019",
     "decision_status": ""
+  },
+  "446/2025": {
+    "supreme_case_number": "2026-158",
+    "supreme_case_link": "https://island.is/s/haestirettur/akvardanir/05B387ED-CDE7-4D02-9BE5-241E0645E70A",
+    "appeals_case_link": "https://island.is/domar/g-a554cadd-98fe-4f2e-877d-205aed24d74b",
+    "source_type": "ákvörðun",
+    "verdict_date": "1. desember 2026",
+    "decision_status": "Hafnað"
   },
   "448/2019": {
     "supreme_case_number": "2019-252",
@@ -8269,6 +8285,14 @@
       "decision_status": ""
     }
   ],
+  "521/2026": {
+    "supreme_case_number": "2026-140",
+    "supreme_case_link": "https://island.is/s/haestirettur/akvardanir/E7948AD3-1900-4298-B803-2C3F4154C80F",
+    "appeals_case_link": "https://island.is/domar/g-0322b3b9-0cb2-4ecf-adbd-29a8b10cb6b7",
+    "source_type": "ákvörðun",
+    "verdict_date": "25. nóvember 2026",
+    "decision_status": "Samþykkt"
+  },
   "522/2022": {
     "supreme_case_number": "2024-26",
     "supreme_case_link": "https://island.is/s/haestirettur/akvardanir/07C86B6F-3161-4682-991F-E0CCC285098D",
@@ -8283,6 +8307,14 @@
     "appeals_case_link": "https://island.is/domar/g-3e72fddb-7720-48a6-a172-759e8807f161",
     "source_type": "ákvörðun",
     "verdict_date": "21. janúar 2025",
+    "decision_status": "Hafnað"
+  },
+  "523/2026": {
+    "supreme_case_number": "2026-142",
+    "supreme_case_link": "https://island.is/s/haestirettur/akvardanir/3154C665-E5A0-4498-B68E-C146159BD322",
+    "appeals_case_link": "https://island.is/domar/g-51b26072-7b52-4c91-a5d6-2547883185bd",
+    "source_type": "ákvörðun",
+    "verdict_date": "1. desember 2026",
     "decision_status": "Hafnað"
   },
   "524/2020": [
@@ -12747,6 +12779,14 @@
     "appeals_case_link": "https://island.is/domar/g-848a8a99-b253-46e8-9db1-8b2726f5b064",
     "source_type": "ákvörðun",
     "verdict_date": "10. september 2024",
+    "decision_status": "Hafnað"
+  },
+  "824/2025": {
+    "supreme_case_number": "2026-164",
+    "supreme_case_link": "https://island.is/s/haestirettur/akvardanir/0050B207-B155-4F64-9942-963E6E39DE49",
+    "appeals_case_link": "https://island.is/domar/g-6781ed10-217f-4b72-af97-c314ca9c5355",
+    "source_type": "ákvörðun",
+    "verdict_date": "1. desember 2026",
     "decision_status": "Hafnað"
   },
   "825/2018": [
